@@ -1,0 +1,5 @@
+{
+  "name": "APP TẠO THUMBNAIL",
+  "description": "An application to generate thumbnails for YouTube or Reels by providing a personal photo, a style reference photo, a title, and orientation. The app uses AI to combine these elements into a new thumbnail.",
+  "requestFramePermissions": []
+}
